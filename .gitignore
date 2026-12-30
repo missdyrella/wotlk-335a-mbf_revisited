@@ -1,0 +1,14 @@
+# Backup and temp files
+*.bak
+*.tmp
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE folders
+.vscode/
+.idea/
