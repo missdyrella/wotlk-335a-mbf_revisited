@@ -3,7 +3,7 @@
 A World of Warcraft **3.3.5a (WotLK)** addon that collects minimap buttons into a single movable, customizable frame.
 
 **Maintained by:** Dyrella  
-**Repository:** https://github.com/missdyrella/wotlk-335a-mbf_revisited  
+**Repository:** https://github.com/missdyrella/wotlk-335a-mbf-revisited  
 **Based on:** Minimap Button Frame Enhanced (v3.1) by Angelouss, which itself updated the original Minimap Button Frame:  
 - Original Curse Link: http://wow.curse.com/downloads/wow-addons/details/minimap-button-frame.aspx
 
@@ -20,9 +20,9 @@ A World of Warcraft **3.3.5a (WotLK)** addon that collects minimap buttons into 
 ## Installation
 1. Download or clone the repository:
    ```bash
-   git clone https://github.com/missdyrella/wotlk-335a-mbf_revisited.git
+   git clone https://github.com/missdyrella/wotlk-335a-mbf-revisited.git
    ```
-2. Extract/copy the `Minimap_Button_Frame_Revisited` folder into your `<WoW_dir>\Interface\AddOns\` directory.
+2. Copy the `Minimap_Button_Frame_Revisited` folder into your `<WoW_dir>\Interface\AddOns\` directory.
 3. Restart WoW (or run `/reload` if updating).
 
 ---
